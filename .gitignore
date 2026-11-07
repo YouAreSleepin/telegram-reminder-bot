@@ -1,4 +1,5 @@
-.env
-__pycache__/
+*.json
 *.pyc
+.env
 .venv/
+__pycache__/
